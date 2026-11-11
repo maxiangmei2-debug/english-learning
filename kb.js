@@ -367,9 +367,10 @@
 /* INJECT-WB-20261029-KB */
 /* INJECT-WB-20261102-KB */
 /* INJECT-WB-20261111-KB */
+/* INJECT-WB-20261111-MC26-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-    version: '20261111-mc27',
+    version: '20261111-mc26',
     items: [
       // —— 星期 ——
       { id: 'seed_monday',    content: 'Monday',    meaning: '星期一', type: 'word', ph: '/ˈmʌndeɪ/',     level: 'B1' },
@@ -1829,6 +1830,70 @@ var KB_SEED = /* SEED-MC21-WB */
     ,{"id":"seed_wb_1111_19_s","content":"There was a large consumption of pizza by a group of teenagers.","meaning":"这群青少年吃掉了大量披萨。","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1111_20_s","content":"A group of teenagers consumed a large pizza.","meaning":"一群青少年吃掉了一个大披萨。（上句同义句）","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1111_21_s","content":"After two months of hard work, a group of college students decided to binge drinking at the local bar.","meaning":"经过两个月的辛苦学习，一群大学生决定去当地酒吧酗酒。","type":"sentence","level":"B2","noTest":true}
+
+    ,{"id":"seed_wb_1126_1_v","content":"career","meaning":"职业，事业","type":"word","level":"B2","ph":"/kəˈrɪə(r)/"}
+    ,{"id":"seed_wb_1126_2_v","content":"business","meaning":"商业，生意，经商","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1126_3_v","content":"law","meaning":"法律","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1126_4_v","content":"stuff","meaning":"东西，事情（口语）","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1126_5_v","content":"overseas","meaning":"在海外，国外","type":"word","level":"B2","ph":"/ˌəʊvəˈsiːz/"}
+    ,{"id":"seed_wb_1126_6_v","content":"regular","meaning":"常规的，普通的","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1126_7_v","content":"fit","meaning":"健康的，体态好的","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1126_8_v","content":"agent","meaning":"经纪人","type":"word","level":"B2","ph":"/ˈeɪdʒənt/"}
+    ,{"id":"seed_wb_1126_9_v","content":"medical school","meaning":"医学院","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1126_10_v","content":"developing country","meaning":"发展中国家","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1126_11_v","content":"nine-to-five","meaning":"朝九晚五","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1126_12_v","content":"children's hospital","meaning":"儿童医院","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1126_13_p","content":"look for","meaning":"寻找（强调找的动作）","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_14_p","content":"make up one's mind","meaning":"下定决心、拿定主意","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_15_p","content":"be stuck in","meaning":"被困在、陷于","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_16_p","content":"get out","meaning":"出去、走出去","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_17_p","content":"be interested in sth / doing sth","meaning":"对……感兴趣","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_18_p","content":"make good money","meaning":"赚大钱","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_19_p","content":"make a lot of money","meaning":"赚很多钱","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_20_p","content":"at this point in my life","meaning":"在我人生的这个阶段","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_21_p","content":"boring stuff like that","meaning":"这类枯燥的工作／事情","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_22_p","content":"a long way away","meaning":"很远；遥遥无期","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_23_p","content":"get into","meaning":"进入；考上","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_24_p","content":"have in mind","meaning":"心里想着、打算","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_25_p","content":"break into","meaning":"顺利进入（某个行业、圈子）","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_26_p","content":"for a while","meaning":"一段时间；短期内","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_27_p","content":"work out","meaning":"锻炼","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_28_p","content":"take lessons","meaning":"上课","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_29_p","content":"work out at the gym","meaning":"在健身房锻炼","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_30_p","content":"take acting lessons","meaning":"上表演课","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_31_p","content":"in front of the crowd","meaning":"在众人面前","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_32_p","content":"get into acting","meaning":"入行做演员","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_33_p","content":"break into movies","meaning":"打进电影圈","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_34_p","content":"nine-to-five job","meaning":"朝九晚五的工作","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_35_p","content":"get into medical school","meaning":"考上医学院","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_36_p","content":"law or business","meaning":"法律或商业（行业）","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1126_37_s","content":"So what kind of job are you looking for?","meaning":"那么，你在找什么样的工作？","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_38_s","content":"Well, I haven't made up my mind.","meaning":"嗯，我还没有拿定主意。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_39_s","content":"I love working with people, and I love traveling.","meaning":"我喜欢和人打交道，也喜欢旅行。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_40_s","content":"I don't want a job where I'm stuck in an office all day.","meaning":"我不想要一份整天困在办公室里的工作。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_41_s","content":"I want to get out and see the world.","meaning":"我想走出去，看看这个世界。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_42_s","content":"Are you interested in working in business?","meaning":"你对经商感兴趣吗？","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_43_s","content":"That's where you can sometimes make good money.","meaning":"做这行有时候可以赚不少钱。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_44_s","content":"I'm not really interested in making a lot of money at this point in my life.","meaning":"在人生现阶段，我并不是很想赚很多钱。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_45_s","content":"I'll worry about that later.","meaning":"钱的事我以后再考虑。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_46_s","content":"What kind of career are you planning for yourself?","meaning":"你打算从事什么样的职业？","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_47_s","content":"I don't know. I think I'd like to have a job where I can help people.","meaning":"我不知道。我想找一份可以帮助别人的工作。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_48_s","content":"Everybody else in my family is in law or business, you know, boring stuff like that.","meaning":"我家里其他人都从事法律或者商业行业，你懂的，就是这类枯燥的工作。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_49_s","content":"That's just not for me.","meaning":"那根本不适合我。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_50_s","content":"I know I'd like to work overseas, though.","meaning":"不过我知道我想去海外工作。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_51_s","content":"Maybe in a children's hospital in a developing country.","meaning":"也许是在一个发展中国家的儿童医院。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_52_s","content":"But that's a long way away.","meaning":"但那还遥遥无期。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_53_s","content":"I have to get into medical school first, and that's not going to be easy!","meaning":"我得先考上医学院，而这并不容易！","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_54_s","content":"What kind of job do I have in mind?","meaning":"我心里想找什么样的工作？","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_55_s","content":"Well, I don't want a regular nine-to-five job.","meaning":"嗯，我不想要一份普通的朝九晚五的工作。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_56_s","content":"Eventually, I'd like to get into acting, maybe even break into movies.","meaning":"最终，我想入行做演员，甚至打进电影圈。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_57_s","content":"But I guess that won't happen for a while.","meaning":"但我猜这件事短期内不会实现。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_58_s","content":"So what are you doing in the meantime?","meaning":"那在此期间你在做什么呢？","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_59_s","content":"Well, I work out at the gym nearly every day.","meaning":"我几乎每天都去健身房锻炼。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_60_s","content":"I need to be really fit.","meaning":"我需要保持很好的体态／身材。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_61_s","content":"And I'm taking acting lessons as well so that I feel comfortable in front of the crowd.","meaning":"我也在上表演课，这样在人群面前我就能放得开。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_62_s","content":"I just had some pictures taken to show to agents in the city.","meaning":"我刚拍了一些照片，拿给城里的经纪人看。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1126_63_s","content":"Would you like to see them?","meaning":"你想看看吗？","type":"sentence","level":"B2","noTest":true}
 ]
   };
   function runSeed() {
