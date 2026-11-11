@@ -366,9 +366,10 @@
 /* INJECT-WB-20261028-KB */
 /* INJECT-WB-20261029-KB */
 /* INJECT-WB-20261102-KB */
+/* INJECT-WB-20261111-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-    version: '20261102-mc29-other',
+    version: '20261111-mc27',
     items: [
       // —— 星期 ——
       { id: 'seed_monday',    content: 'Monday',    meaning: '星期一', type: 'word', ph: '/ˈmʌndeɪ/',     level: 'B1' },
@@ -1806,6 +1807,28 @@ var KB_SEED = /* SEED-MC21-WB */
     ,{"id":"seed_wb_1102_36_s","content":"To some extent, I agree with you.","meaning":"在某种程度上我同意你。","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1102_37_s","content":"We are on the same page about the schedule.","meaning":"我们在日程安排上意见一致。","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1102_38_s","content":"From my point of view, it is a good idea.","meaning":"在我看来这是个好主意。","type":"sentence","level":"B2","noTest":true}
+
+    ,{"id":"seed_wb_1111_1_v","content":"comeback","meaning":"复出；回归","type":"word","level":"B2","ph":"/ˈkʌmbæk/"}
+    ,{"id":"seed_wb_1111_2_v","content":"self-control","meaning":"自控力，自制力","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1111_3_v","content":"addiction","meaning":"瘾；嗜好","type":"word","level":"B2","ph":"/əˈdɪkʃn/"}
+    ,{"id":"seed_wb_1111_4_v","content":"closet","meaning":"壁橱，储物柜","type":"word","level":"B2","ph":"/ˈklɒzɪt/"}
+    ,{"id":"seed_wb_1111_5_v","content":"wardrobe","meaning":"衣柜；（个人全部）衣物","type":"word","level":"B2","ph":"/ˈwɔːdrəʊb/"}
+    ,{"id":"seed_wb_1111_6_v","content":"intentionally","meaning":"有意地，刻意地","type":"word","level":"B2","ph":"/ɪnˈtenʃənəli/"}
+    ,{"id":"seed_wb_1111_7_v","content":"consumption","meaning":"消耗；消费量","type":"word","level":"B2","ph":"/kənˈsʌmpʃn/"}
+    ,{"id":"seed_wb_1111_8_v","content":"binge","meaning":"放纵，无节制的行为","type":"word","level":"B2","ph":"/bɪndʒ/"}
+    ,{"id":"seed_wb_1111_9_p","content":"make a comeback","meaning":"复出；回归","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1111_10_p","content":"Dry month","meaning":"戒断月","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1111_11_p","content":"Dry January","meaning":"一月戒酒月","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1111_12_p","content":"Sober October","meaning":"十月戒酒月","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1111_13_p","content":"30-Day Couch to 5K","meaning":"30 天从久坐到跑完 5 公里挑战","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1111_14_p","content":"Complete a 5K run every single day","meaning":"每天完成 5 公里跑步","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1111_15_p","content":"a large consumption of","meaning":"大量的……消耗 / 食用","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1111_16_p","content":"binge drinking","meaning":"酗酒，无节制地狂饮","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1111_17_s","content":"BigBang is planning to make a comeback in 2028.","meaning":"BigBang 计划在 2028 年回归。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1111_18_s","content":"A boy intentionally kicked a girl at school.","meaning":"一个男孩在学校故意踢了一个女孩。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1111_19_s","content":"There was a large consumption of pizza by a group of teenagers.","meaning":"这群青少年吃掉了大量披萨。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1111_20_s","content":"A group of teenagers consumed a large pizza.","meaning":"一群青少年吃掉了一个大披萨。（上句同义句）","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1111_21_s","content":"After two months of hard work, a group of college students decided to binge drinking at the local bar.","meaning":"经过两个月的辛苦学习，一群大学生决定去当地酒吧酗酒。","type":"sentence","level":"B2","noTest":true}
 ]
   };
   function runSeed() {
