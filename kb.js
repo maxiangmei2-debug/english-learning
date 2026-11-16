@@ -368,9 +368,10 @@
 /* INJECT-WB-20261102-KB */
 /* INJECT-WB-20261111-KB */
 /* INJECT-WB-20261111-MC26-KB */
+/* INJECT-WB-20261116-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-    version: '20261111-mc26',
+    version: '20261116-mc17-07-08-26',
     items: [
       // —— 星期 ——
       { id: 'seed_monday',    content: 'Monday',    meaning: '星期一', type: 'word', ph: '/ˈmʌndeɪ/',     level: 'B1' },
@@ -1804,7 +1805,7 @@ var KB_SEED = /* SEED-MC21-WB */
     ,{"id":"seed_wb_1102_32_s","content":"I reckon we need more time to finish the project.","meaning":"我觉得我们需要更多时间来完成这个项目。","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1102_33_s","content":"What do you think about this plan?","meaning":"你觉得这个计划怎么样？","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1102_34_s","content":"I completely agree with you.","meaning":"我完全同意你。","type":"sentence","level":"B2","noTest":true}
-    ,{"id":"seed_wb_1102_35_s","content":"I’m afraid I disagree with that idea.","meaning":"恐怕我不同意那个想法。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1102_35_s","content":"I'm afraid I disagree with that idea.","meaning":"恐怕我不同意那个想法。","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1102_36_s","content":"To some extent, I agree with you.","meaning":"在某种程度上我同意你。","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1102_37_s","content":"We are on the same page about the schedule.","meaning":"我们在日程安排上意见一致。","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1102_38_s","content":"From my point of view, it is a good idea.","meaning":"在我看来这是个好主意。","type":"sentence","level":"B2","noTest":true}
@@ -1894,6 +1895,97 @@ var KB_SEED = /* SEED-MC21-WB */
     ,{"id":"seed_wb_1126_61_s","content":"And I'm taking acting lessons as well so that I feel comfortable in front of the crowd.","meaning":"我也在上表演课，这样在人群面前我就能放得开。","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1126_62_s","content":"I just had some pictures taken to show to agents in the city.","meaning":"我刚拍了一些照片，拿给城里的经纪人看。","type":"sentence","level":"B2","noTest":true}
     ,{"id":"seed_wb_1126_63_s","content":"Would you like to see them?","meaning":"你想看看吗？","type":"sentence","level":"B2","noTest":true}
+
+    ,{"id":"seed_wb_1116_1","content":"electronics","meaning":"电子产品","type":"word","level":"B2","ph":"/ɪˌlekˈtrɒnɪks/"}
+    ,{"id":"seed_wb_1116_2","content":"furniture","meaning":"家具（不可数）","type":"word","level":"B2","ph":"/ˈfɜːnɪtʃə(r)/"}
+    ,{"id":"seed_wb_1116_3","content":"category","meaning":"类别，种类","type":"word","level":"B2","ph":"/ˈkætəɡəri/"}
+    ,{"id":"seed_wb_1116_4","content":"trade-off","meaning":"取舍，权衡利弊","type":"word","level":"B2","ph":"/ˈtreɪd ɒf/"}
+    ,{"id":"seed_wb_1116_5","content":"simple","meaning":"简约的","type":"word","level":"B2","ph":"/ˈsɪmpl/"}
+    ,{"id":"seed_wb_1116_6","content":"stylish","meaning":"时髦的，有格调的","type":"word","level":"B2","ph":"/ˈstaɪlɪʃ/"}
+    ,{"id":"seed_wb_1116_7","content":"projector","meaning":"投影仪","type":"word","level":"B2","ph":"/prəˈdʒektə(r)/"}
+    ,{"id":"seed_wb_1116_8","content":"durable","meaning":"耐用的","type":"word","level":"B2","ph":"/ˈdjʊərəbl/"}
+    ,{"id":"seed_wb_1116_9","content":"catalog","meaning":"产品目录册","type":"word","level":"B2","ph":"/ˈkætəlɒɡ/"}
+    ,{"id":"seed_wb_1116_10","content":"a personal trainer","meaning":"私人教练","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_11","content":"bare floors","meaning":"裸露地板","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_12","content":"bare feet","meaning":"光脚","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_13","content":"stay under budget","meaning":"控制在预算以内","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_14","content":"out of budget","meaning":"在预算之外","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_15","content":"out of our $1500 budget","meaning":"从 1500 美元预算中支出","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_16","content":"We decided to create a simple/cozy/comfortable/modern/designer's style living room.","meaning":"我们打算打造一间简约／温馨／舒适／现代／设计师风格的客厅。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_17","content":"Our favourite item is the... because it is comfortable, stylish, practical...","meaning":"我们最喜欢的物件是……，因为它舒适、美观、实用。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_18","content":"We really wanted the..., but it was too expensive, so we chose the... instead.","meaning":"我们本来很想要……，但太贵了，所以换成选……","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_19","content":"In total, we spent $... out of our $1500 budget and collected ____ stars.","meaning":"总共花费……美元，总预算 1500 美元，获得____颗星。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_20","content":"We saved money on the (category name) so that we could afford the (category name).","meaning":"我们在【某品类】上省钱，这样才能负担得起【另一品类】。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_21","content":"We still have $... left in our budget for future decorations.","meaning":"预算还剩余……美元，可用于后续装饰。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_22","content":"Even though it's expensive, we like it.","meaning":"虽然很贵，但我们很喜欢。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_23","content":"Even if it's expensive, I still want it.","meaning":"就算很贵，我还是想要。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_24","content":"We decided to create a comfortable living room.","meaning":"我们打算打造一间舒适的客厅。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_25","content":"We saved money on the furniture so that we could afford the projector.","meaning":"我们在家具上省钱，这样才能买得起投影仪。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_26","content":"We still have some money left in our budget for future decorations.","meaning":"我们预算还剩一些钱，可用于后续装饰。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_27","content":"flexible","meaning":"灵活的","type":"word","level":"B2","ph":"/ˈfleksəbl/"}
+    ,{"id":"seed_wb_1116_28","content":"psychologist","meaning":"心理学家","type":"word","level":"B2","ph":"/saɪˈkɒlədʒɪst/"}
+    ,{"id":"seed_wb_1116_29","content":"realistic","meaning":"务实的，现实的","type":"word","level":"B2","ph":"/ˌriːəˈlɪstɪk/"}
+    ,{"id":"seed_wb_1116_30","content":"practical","meaning":"注重实际的，实用的","type":"word","level":"B2","ph":"/ˈpræktɪkl/"}
+    ,{"id":"seed_wb_1116_31","content":"theoretical","meaning":"理论上的","type":"word","level":"B2","ph":"/ˌθiːəˈretɪkl/"}
+    ,{"id":"seed_wb_1116_32","content":"investigative","meaning":"擅长调研的","type":"word","level":"B2","ph":"/ɪnˈvestɪɡətɪv/"}
+    ,{"id":"seed_wb_1116_33","content":"curious","meaning":"好奇的","type":"word","level":"B2","ph":"/ˈkjʊəriəs/"}
+    ,{"id":"seed_wb_1116_34","content":"analyze","meaning":"分析","type":"word","level":"B2","ph":"/ˈænəlaɪz/"}
+    ,{"id":"seed_wb_1116_35","content":"artistic","meaning":"有艺术感的","type":"word","level":"B2","ph":"/ɑːˈtɪstɪk/"}
+    ,{"id":"seed_wb_1116_36","content":"imaginative","meaning":"富有想象力的","type":"word","level":"B2","ph":"/ɪˈmædʒɪnətɪv/"}
+    ,{"id":"seed_wb_1116_37","content":"creative","meaning":"有创造力的","type":"word","level":"B2","ph":"/kriˈeɪtɪv/"}
+    ,{"id":"seed_wb_1116_38","content":"sociable","meaning":"善于社交的","type":"word","level":"B2","ph":"/ˈsəʊʃəbl/"}
+    ,{"id":"seed_wb_1116_39","content":"persuade","meaning":"劝说","type":"word","level":"B2","ph":"/pəˈsweɪd/"}
+    ,{"id":"seed_wb_1116_40","content":"conventional","meaning":"传统的","type":"word","level":"B2","ph":"/kənˈvenʃənl/"}
+    ,{"id":"seed_wb_1116_41","content":"counsel","meaning":"提供建议、指导","type":"word","level":"B2","ph":"/ˈkaʊnsl/"}
+    ,{"id":"seed_wb_1116_42","content":"tear","meaning":"撕破","type":"word","level":"B2","ph":"/teə(r)/"}
+    ,{"id":"seed_wb_1116_43","content":"work environment is supportive","meaning":"氛围友好、有人支持的工作环境","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_44","content":"rush to do sth","meaning":"急忙去做某事","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_45","content":"rush to + 地点","meaning":"赶往某地","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_46","content":"work with sb","meaning":"和某人合作","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_47","content":"work with sth","meaning":"使用某物","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_48","content":"work with problems","meaning":"处理问题","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_49","content":"keep track of","meaning":"记录，追踪","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_50","content":"follow the traditional things","meaning":"遵循传统","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_51","content":"She realized the problem was ...","meaning":"她意识到问题是……","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_52","content":"I'm most similar to ____ type.","meaning":"我最接近____类型。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_53","content":"I'm ___. / I like ____.","meaning":"我是……／我喜欢……","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_54","content":"Jobs such as a ____ would suit me well.","meaning":"像____这类工作会很适合我。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_55","content":"She realized the problem was serious.","meaning":"她意识到问题很严重。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_56","content":"I am most similar to the investigative type.","meaning":"我最接近调研型。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_57","content":"Jobs such as a psychologist would suit me well.","meaning":"像心理学家这类工作会很适合我。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_58","content":"A work environment is supportive when people cooperate.","meaning":"当大家相互合作时，工作氛围是有人支持的。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_59","content":"script","meaning":"剧本","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1116_60","content":"murder","meaning":"谋杀","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1116_61","content":"victim","meaning":"受害者","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1116_62","content":"suspect","meaning":"嫌疑人","type":"word","level":"B2"}
+    ,{"id":"seed_wb_1116_63","content":"The detective looked for the victim and the suspect.","meaning":"侦探寻找受害者和嫌疑人。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_64","content":"photographer","meaning":"摄影师","type":"word","level":"B2","ph":"/fəˈtɒɡrəfə(r)/"}
+    ,{"id":"seed_wb_1116_65","content":"pilot","meaning":"飞行员","type":"word","level":"B2","ph":"/ˈpaɪlət/"}
+    ,{"id":"seed_wb_1116_66","content":"vet","meaning":"兽医","type":"word","level":"B2","ph":"/vet/"}
+    ,{"id":"seed_wb_1116_67","content":"professor","meaning":"教授","type":"word","level":"B2","ph":"/prəˈfesə(r)/"}
+    ,{"id":"seed_wb_1116_68","content":"lecturer","meaning":"讲师","type":"word","level":"B2","ph":"/ˈlektʃərə(r)/"}
+    ,{"id":"seed_wb_1116_69","content":"certification","meaning":"证书，认证","type":"word","level":"B2","ph":"/ˌsɜːtɪfɪˈkeɪʃn/"}
+    ,{"id":"seed_wb_1116_70","content":"firm","meaning":"公司；律所","type":"word","level":"B2","ph":"/fɜːm/"}
+    ,{"id":"seed_wb_1116_71","content":"work abroad","meaning":"出国工作","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_72","content":"get into + 行业","meaning":"进入某行业","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_73","content":"fashion industry","meaning":"时尚行业","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_74","content":"software development","meaning":"软件开发","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_75","content":"start out as","meaning":"最初是（某身份）","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_76","content":"end up doing","meaning":"最终做了……","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_77","content":"at one point","meaning":"曾经一度","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_78","content":"current job","meaning":"当前工作","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_79","content":"get to do sth","meaning":"得以／能够做某事","type":"phrase","level":"B2"}
+    ,{"id":"seed_wb_1116_80","content":"I'd love to become a photographer.","meaning":"我很想成为一名摄影师。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_81","content":"I've always wanted to work abroad.","meaning":"我一直想要出国工作／当飞行员。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_82","content":"I'd like to get into the fashion industry.","meaning":"我想进入时尚行业／演艺行业。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_83","content":"What I like about it is the travel.","meaning":"我喜欢这份工作的地方在于……","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_84","content":"I get to travel.","meaning":"我可以到处旅行。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_85","content":"I started out as a shop assistant.","meaning":"我最初的工作是店员。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_86","content":"I got into software development.","meaning":"我进入了市场营销／软件开发行业。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_87","content":"I ended up working at a law firm.","meaning":"但我最后在一家律所工作。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_88","content":"I've been doing it for 3 years.","meaning":"这份工作我已经做了 3 年。（现在完成进行时）","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_89","content":"At one point I wanted to become a pilot.","meaning":"曾经一度，我想当飞行员。","type":"sentence","level":"B2","noTest":true}
+    ,{"id":"seed_wb_1116_90","content":"But in the end I decided to stay in my current job.","meaning":"但最后，我决定继续做现在这份工作。","type":"sentence","level":"B2","noTest":true}
 ]
   };
   function runSeed() {
