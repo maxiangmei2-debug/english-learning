@@ -370,9 +370,10 @@
 /* INJECT-WB-20261111-MC26-KB */
 /* INJECT-WB-20261116-KB */
 /* INJECT-B3-20261118-KB */
+/* INJECT-B3-MC05-20261127-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-  "version": "20261118-b3-full40",
+  "version": "20261127-b3-mc05",
   "items": [
     {
       "id": "seed_monday",
@@ -15818,6 +15819,267 @@ var KB_SEED = /* SEED-MC21-WB */
       "ph": "/tʌf/",
       "level": "B3",
       "topic": "B3-MC40 Teamwork Makes the Dream Work 团队合作成就梦想"
+    },
+    {
+      "id": "b3mc05w_1795746273111_0",
+      "content": "insight",
+      "meaning": "洞察力，深刻见解",
+      "type": "word",
+      "ph": "/ˈɪnsaɪt/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05w_1795746273111_1",
+      "content": "essential",
+      "meaning": "必不可少的；本质的",
+      "type": "word",
+      "ph": "/ɪˈsenʃl/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05w_1795746273111_2",
+      "content": "consumption",
+      "meaning": "消费，消耗",
+      "type": "word",
+      "ph": "/kənˈsʌmpʃn/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05w_1795746273111_3",
+      "content": "clutter",
+      "meaning": "杂乱；杂物；弄乱",
+      "type": "word",
+      "ph": "/ˈklʌtə(r)/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05w_1795746273111_4",
+      "content": "intentionally",
+      "meaning": "有意地，刻意地",
+      "type": "word",
+      "ph": "/ɪnˈtenʃənəli/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05w_1795746273111_5",
+      "content": "founder",
+      "meaning": "创始人",
+      "type": "word",
+      "ph": "/ˈfaʊndə(r)/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05w_1795746273111_6",
+      "content": "recipe",
+      "meaning": "食谱，配方",
+      "type": "word",
+      "ph": "/ˈresəpi/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05w_1795746273111_7",
+      "content": "reject",
+      "meaning": "拒绝，驳回",
+      "type": "word",
+      "ph": "/rɪˈdʒekt/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05w_1795746273111_10",
+      "content": "rebuild",
+      "meaning": "重建",
+      "type": "word",
+      "ph": "/ˌriːˈbɪld/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05w_1795746273111_11",
+      "content": "passion",
+      "meaning": "激情，热爱",
+      "type": "word",
+      "ph": "/ˈpæʃn/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_0",
+      "content": "get ahead",
+      "meaning": "取得成就，出人头地",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_1",
+      "content": "get to the top",
+      "meaning": "登上顶峰",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_2",
+      "content": "you name it",
+      "meaning": "凡是你想得到的，诸如此类",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_3",
+      "content": "graduate from college",
+      "meaning": "大学毕业",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_4",
+      "content": "get off to a good start",
+      "meaning": "开局顺利",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_5",
+      "content": "get sb down",
+      "meaning": "使某人沮丧，打击某人",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_6",
+      "content": "get in one's way",
+      "meaning": "阻碍某人",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_7",
+      "content": "tend to do sth",
+      "meaning": "往往，倾向于做某事",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_8",
+      "content": "get on with sth",
+      "meaning": "继续进行某事",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_9",
+      "content": "come easily",
+      "meaning": "轻易获得",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_10",
+      "content": "rice cooker",
+      "meaning": "电饭煲",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_11",
+      "content": "celebrity chef",
+      "meaning": "名厨",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_12",
+      "content": "formal training",
+      "meaning": "正规培训",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_13",
+      "content": "culinary arts",
+      "meaning": "烹饪艺术",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_14",
+      "content": "build a career around sth",
+      "meaning": "依托某事发展事业",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_15",
+      "content": "pick up",
+      "meaning": "学会；捡起；养成",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_16",
+      "content": "let go of many obsessions",
+      "meaning": "放下执念",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_17",
+      "content": "on our rare days off",
+      "meaning": "在我们难得的休息日",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3mc05p_1795746273111_18",
+      "content": "in a row",
+      "meaning": "连续地",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
     }
   ]
 };
