@@ -371,9 +371,10 @@
 /* INJECT-WB-20261116-KB */
 /* INJECT-B3-20261118-KB */
 /* INJECT-B3-MC05-20261127-KB */
+/* INJECT-B3-WB-20261130-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-  "version": "20261127-b3-mc05",
+  "version": "20261130-b3-wb-mc05-mc15-other",
   "items": [
     {
       "id": "seed_monday",
@@ -16080,6 +16081,537 @@ var KB_SEED = /* SEED-MC21-WB */
       "ph": "",
       "level": "B3",
       "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w0_20261130",
+      "content": "influential",
+      "meaning": "有影响力的",
+      "type": "word",
+      "ph": "/ˌɪnˈfluːənʃl/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w1_20261130",
+      "content": "aesthetic",
+      "meaning": "审美；美感；美学的",
+      "type": "word",
+      "ph": "/iːsˈθetɪk/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w2_20261130",
+      "content": "fame",
+      "meaning": "名声，名望",
+      "type": "word",
+      "ph": "/feɪm/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w3_20261130",
+      "content": "famous",
+      "meaning": "著名的",
+      "type": "word",
+      "ph": "/ˈfeɪməs/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w4_20261130",
+      "content": "self-disciplined",
+      "meaning": "自律的",
+      "type": "word",
+      "ph": "/ˌself ˈdɪsəplɪnd/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w5_20261130",
+      "content": "hard-working",
+      "meaning": "勤奋的",
+      "type": "word",
+      "ph": "/ˌhɑːd ˈwɜːkɪŋ/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w6_20261130",
+      "content": "talented",
+      "meaning": "有天赋的",
+      "type": "word",
+      "ph": "/ˈtæləntɪd/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w7_20261130",
+      "content": "ambitious",
+      "meaning": "有雄心的，有抱负的",
+      "type": "word",
+      "ph": "/æmˈbɪʃəs/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w8_20261130",
+      "content": "confident",
+      "meaning": "自信的",
+      "type": "word",
+      "ph": "/ˈkɒnfɪdənt/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w9_20261130",
+      "content": "self-oriented",
+      "meaning": "以自我为中心的",
+      "type": "word",
+      "ph": "/ˌself ˈɔːrientɪd/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_w10_20261130",
+      "content": "determined",
+      "meaning": "坚定的，有决心的",
+      "type": "word",
+      "ph": "/dɪˈtɜːmɪnd/",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p0_20261130",
+      "content": "clear goals",
+      "meaning": "清晰的目标",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p1_20261130",
+      "content": "highly focused",
+      "meaning": "高度专注",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p2_20261130",
+      "content": "have good luck",
+      "meaning": "运气好",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p3_20261130",
+      "content": "good health",
+      "meaning": "身体健康",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p4_20261130",
+      "content": "good vision (future)",
+      "meaning": "良好的远见",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p5_20261130",
+      "content": "good management",
+      "meaning": "良好的管理",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p6_20261130",
+      "content": "have courage",
+      "meaning": "有勇气",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p7_20261130",
+      "content": "learn from failures",
+      "meaning": "从失败中学习",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p8_20261130",
+      "content": "out of luck",
+      "meaning": "运气不好",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC05_p9_20261130",
+      "content": "have the freedom to choose what to do",
+      "meaning": "有自由选择做什么",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC05 Three Characteristics of Successful People 成功者的三个特质"
+    },
+    {
+      "id": "b3wbMC15_w0_20261130",
+      "content": "decent",
+      "meaning": "得体的，体面的",
+      "type": "word",
+      "ph": "/ˈdiːsnt/",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_w1_20261130",
+      "content": "straightforward",
+      "meaning": "直接的，直截了当的",
+      "type": "word",
+      "ph": "/ˌstreɪtˈfɔːwəd/",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_w2_20261130",
+      "content": "weakness",
+      "meaning": "弱点，缺点",
+      "type": "word",
+      "ph": "/ˈwiːknəs/",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_w3_20261130",
+      "content": "interview",
+      "meaning": "面试",
+      "type": "word",
+      "ph": "/ˈɪntəvjuː/",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_w4_20261130",
+      "content": "mirror",
+      "meaning": "镜子",
+      "type": "word",
+      "ph": "/ˈmɪrə(r)/",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_p0_20261130",
+      "content": "trip you up",
+      "meaning": "使你有麻烦；把你难住",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_p1_20261130",
+      "content": "caught off guard",
+      "meaning": "措手不及",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_p2_20261130",
+      "content": "tricky/difficult question",
+      "meaning": "棘手的问题",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_p3_20261130",
+      "content": "wear a decent suit",
+      "meaning": "穿得体面的西装",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_p4_20261130",
+      "content": "common interview questions",
+      "meaning": "常见面试问题",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_p5_20261130",
+      "content": "practice your speech",
+      "meaning": "练习你的讲话",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_p6_20261130",
+      "content": "in front of a mirror",
+      "meaning": "在镜子前",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_p7_20261130",
+      "content": "concise and concrete",
+      "meaning": "简洁而具体",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wbMC15_p8_20261130",
+      "content": "understand the company's culture",
+      "meaning": "了解公司文化",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3wb其他_w0_20261130",
+      "content": "revenue",
+      "meaning": "收入，营收",
+      "type": "word",
+      "ph": "/ˈrevənuː/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w1_20261130",
+      "content": "hassle free",
+      "meaning": "无麻烦的，轻松的",
+      "type": "word",
+      "ph": "/ˈhæsl friː/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w2_20261130",
+      "content": "expert",
+      "meaning": "专家",
+      "type": "word",
+      "ph": "/ˈekspɜːt/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w3_20261130",
+      "content": "suggest",
+      "meaning": "建议；表明",
+      "type": "word",
+      "ph": "/səˈdʒest/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w4_20261130",
+      "content": "grand",
+      "meaning": "宏伟的，盛大的",
+      "type": "word",
+      "ph": "/ɡrænd/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w5_20261130",
+      "content": "back",
+      "meaning": "支持，帮助",
+      "type": "word",
+      "ph": "/bæk/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w6_20261130",
+      "content": "unfamiliar",
+      "meaning": "不熟悉的",
+      "type": "word",
+      "ph": "/ˌʌnfəˈmɪliə(r)/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w7_20261130",
+      "content": "deposit",
+      "meaning": "押金；存款",
+      "type": "word",
+      "ph": "/dɪˈpɒzɪt/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w8_20261130",
+      "content": "cost-effective",
+      "meaning": "划算的，有成本效益的",
+      "type": "word",
+      "ph": "/ˌkɒst ɪˈfektɪv/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w9_20261130",
+      "content": "impressive",
+      "meaning": "令人印象深刻的",
+      "type": "word",
+      "ph": "/ɪmˈpresɪv/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w10_20261130",
+      "content": "overnight",
+      "meaning": "一夜之间；通宵的",
+      "type": "word",
+      "ph": "/ˌəʊvəˈnaɪt/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w11_20261130",
+      "content": "reportedly",
+      "meaning": "据说，据报道",
+      "type": "word",
+      "ph": "/rɪˈpɔːtɪdli/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w12_20261130",
+      "content": "burned out",
+      "meaning": "精疲力尽的",
+      "type": "word",
+      "ph": "/ˌbɜːnd ˈaʊt/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_w13_20261130",
+      "content": "favor",
+      "meaning": "偏爱；恩惠",
+      "type": "word",
+      "ph": "/ˈfeɪvə(r)/",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p0_20261130",
+      "content": "all's well that ends well",
+      "meaning": "结局好，一切都好",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p1_20261130",
+      "content": "get off the ground",
+      "meaning": "开始运作；起飞",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p2_20261130",
+      "content": "tend to do",
+      "meaning": "倾向于做某事",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p3_20261130",
+      "content": "get ahead in life",
+      "meaning": "在生活中出人头地",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p4_20261130",
+      "content": "you name it",
+      "meaning": "凡是你想得到的",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p5_20261130",
+      "content": "out of luck",
+      "meaning": "运气不好",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p6_20261130",
+      "content": "a pain in the neck",
+      "meaning": "讨厌的人／事，烦心事",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p7_20261130",
+      "content": "widen her horizons",
+      "meaning": "增长见识，开阔眼界",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p8_20261130",
+      "content": "point of view (POV)",
+      "meaning": "观点，看法；视角",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb其他_p9_20261130",
+      "content": "do me a favor",
+      "meaning": "帮我一个忙",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-其他 课堂笔记（无MC主题）"
     }
   ]
 };
