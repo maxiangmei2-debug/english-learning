@@ -69,7 +69,7 @@
       '<button class="lb-btn" data-lv="B2">B2</button>' +
       '<button class="lb-btn" data-lv="B3">B3</button>' +
       '<span class="lb-sep"></span>' +
-      '<a class="lb-home" href="index.html?v=20261202-1557">⌂ 学习中心</a>';
+      '<a class="lb-home" href="index.html?v=20261204-1506">⌂ 学习中心</a>';
     document.body.insertBefore(bar, document.body.firstChild);
     document.body.classList.add('has-level-bar');
     var btns = bar.querySelectorAll('.lb-btn');

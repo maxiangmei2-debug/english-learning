@@ -372,9 +372,10 @@
 /* INJECT-B3-20261118-KB */
 /* INJECT-B3-MC05-20261127-KB */
 /* INJECT-B3-WB-20261130-KB */
+/* INJECT-B3-WB-20261204-MC22-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-  "version": "20261130-b3-wb-mc05-mc15-other",
+  "version": "20261204-b3-wb-mc22",
   "items": [
     {
       "id": "seed_monday",
@@ -16612,6 +16613,294 @@ var KB_SEED = /* SEED-MC21-WB */
       "ph": "",
       "level": "B3",
       "topic": "B3-其他 课堂笔记（无MC主题）"
+    },
+    {
+      "id": "b3wb22_w0_20261204",
+      "content": "ambient noise",
+      "meaning": "环境噪音",
+      "type": "word",
+      "ph": "/ˈæmbiənt nɔɪz/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w1_20261204",
+      "content": "fragmented sleep",
+      "meaning": "碎片化睡眠",
+      "type": "word",
+      "ph": "/fræɡˈmentɪd sliːp/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w2_20261204",
+      "content": "binge watching",
+      "meaning": "刷剧；疯狂追剧",
+      "type": "word",
+      "ph": "/bɪndʒ ˈwɒtʃɪŋ/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w3_20261204",
+      "content": "whine",
+      "meaning": "抱怨；发牢骚",
+      "type": "word",
+      "ph": "/waɪn/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w4_20261204",
+      "content": "jetlag",
+      "meaning": "时差反应",
+      "type": "word",
+      "ph": "/ˈdʒetlæɡ/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w5_20261204",
+      "content": "luggage",
+      "meaning": "行李",
+      "type": "word",
+      "ph": "/ˈlʌɡɪdʒ/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w6_20261204",
+      "content": "trample",
+      "meaning": "踩踏",
+      "type": "word",
+      "ph": "/ˈtræmpl/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w7_20261204",
+      "content": "snore",
+      "meaning": "打鼾",
+      "type": "word",
+      "ph": "/snɔː(r)/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w8_20261204",
+      "content": "turbulence",
+      "meaning": "湍流；动荡",
+      "type": "word",
+      "ph": "/ˈtɜːbjələns/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w9_20261204",
+      "content": "turbulent",
+      "meaning": "动荡的；湍流的",
+      "type": "word",
+      "ph": "/ˈtɜːbjələnt/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w10_20261204",
+      "content": "paranoid",
+      "meaning": "多疑的；偏执的",
+      "type": "word",
+      "ph": "/ˈpærənɔɪd/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w11_20261204",
+      "content": "miscommunication",
+      "meaning": "沟通不畅；误解",
+      "type": "word",
+      "ph": "/ˌmɪskəˌmjuːnɪˈkeɪʃn/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w12_20261204",
+      "content": "complain",
+      "meaning": "抱怨；投诉",
+      "type": "word",
+      "ph": "/kəmˈpleɪn/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w13_20261204",
+      "content": "compensation",
+      "meaning": "赔偿；补偿",
+      "type": "word",
+      "ph": "/ˌkɒmpenˈseɪʃn/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w14_20261204",
+      "content": "time sink",
+      "meaning": "时间陷阱；耗时的事",
+      "type": "word",
+      "ph": "/taɪm sɪŋk/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w15_20261204",
+      "content": "constantly",
+      "meaning": "不断地；总是",
+      "type": "word",
+      "ph": "/ˈkɒnstəntli/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w16_20261204",
+      "content": "perspective",
+      "meaning": "观点；视角",
+      "type": "word",
+      "ph": "/pəˈspektɪv/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w17_20261204",
+      "content": "overwork",
+      "meaning": "过度工作；工作过量",
+      "type": "word",
+      "ph": "/ˌəʊvəˈwɜːk/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w18_20261204",
+      "content": "overpay",
+      "meaning": "多付钱",
+      "type": "word",
+      "ph": "/ˌəʊvəˈpeɪ/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w19_20261204",
+      "content": "overpriced",
+      "meaning": "定价过高的",
+      "type": "word",
+      "ph": "/ˌəʊvəˈpraɪst/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w20_20261204",
+      "content": "overdue",
+      "meaning": "逾期的；过期的",
+      "type": "word",
+      "ph": "/ˌəʊvəˈdjuː/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w21_20261204",
+      "content": "overrated",
+      "meaning": "被高估的",
+      "type": "word",
+      "ph": "/ˌəʊvəˈreɪtɪd/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w22_20261204",
+      "content": "underrated",
+      "meaning": "被低估的",
+      "type": "word",
+      "ph": "/ˌʌndəˈreɪtɪd/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_w23_20261204",
+      "content": "chaotic",
+      "meaning": "混乱的",
+      "type": "word",
+      "ph": "/keɪˈɒtɪk/",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_p0_20261204",
+      "content": "sort your camera roll",
+      "meaning": "整理你的手机相册",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_p1_20261204",
+      "content": "being trampled",
+      "meaning": "被踩踏",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_p2_20261204",
+      "content": "kicking your chair",
+      "meaning": "踢你的椅子",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_p3_20261204",
+      "content": "contrary to popular belief",
+      "meaning": "与普遍看法相反",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_p4_20261204",
+      "content": "baggage claim",
+      "meaning": "行李认领处",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_p5_20261204",
+      "content": "over the world",
+      "meaning": "世界各地",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_p6_20261204",
+      "content": "due to",
+      "meaning": "由于；因为",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb22_p7_20261204",
+      "content": "bet (that)",
+      "meaning": "敢肯定；包管",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
     }
   ]
 };
