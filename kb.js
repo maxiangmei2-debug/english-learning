@@ -373,9 +373,10 @@
 /* INJECT-B3-MC05-20261127-KB */
 /* INJECT-B3-WB-20261130-KB */
 /* INJECT-B3-WB-20261204-MC22-KB */
+/* INJECT-B3-WB-20261215-MC27-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-  "version": "20261204-b3-wb-mc22",
+  "version": "20261215-b3-wb-mc27",
   "items": [
     {
       "id": "seed_monday",
@@ -16901,6 +16902,429 @@ var KB_SEED = /* SEED-MC21-WB */
       "ph": "",
       "level": "B3",
       "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3wb27_w0_20261215",
+      "content": "get along with",
+      "meaning": "与……相处",
+      "type": "word",
+      "ph": "/ɡet əˈlɒŋ wɪð/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w1_20261215",
+      "content": "see eye to eye",
+      "meaning": "意见一致；看法相同",
+      "type": "word",
+      "ph": "/siː aɪ tə aɪ/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w2_20261215",
+      "content": "tension",
+      "meaning": "紧张；张力",
+      "type": "word",
+      "ph": "/ˈtenʃn/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w3_20261215",
+      "content": "take credit for",
+      "meaning": "因……而邀功",
+      "type": "word",
+      "ph": "/teɪk ˈkredɪt fɔː(r)/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w4_20261215",
+      "content": "talk behind someone's back",
+      "meaning": "在某人背后说坏话",
+      "type": "word",
+      "ph": "/tɔːk bɪˈhaɪnd/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w5_20261215",
+      "content": "gossip",
+      "meaning": "闲话；八卦",
+      "type": "word",
+      "ph": "/ˈɡɒsɪp/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w6_20261215",
+      "content": "blame",
+      "meaning": "责备；归咎",
+      "type": "word",
+      "ph": "/bleɪm/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w7_20261215",
+      "content": "fair share",
+      "meaning": "应得的份额；公平的一份",
+      "type": "word",
+      "ph": "/feə(r) ʃeə(r)/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w8_20261215",
+      "content": "binge drinking",
+      "meaning": "暴饮",
+      "type": "word",
+      "ph": "/bɪndʒ ˈdrɪŋkɪŋ/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w9_20261215",
+      "content": "binge watching",
+      "meaning": "刷剧；狂看",
+      "type": "word",
+      "ph": "/bɪndʒ ˈwɒtʃɪŋ/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w10_20261215",
+      "content": "introduce",
+      "meaning": "引入；提出（话题／议题）",
+      "type": "word",
+      "ph": "/ˌɪntrəˈdjuːs/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w11_20261215",
+      "content": "issue",
+      "meaning": "议题；问题",
+      "type": "word",
+      "ph": "/ˈɪʃuː/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w12_20261215",
+      "content": "crude",
+      "meaning": "粗鲁的；粗糙的",
+      "type": "word",
+      "ph": "/kruːd/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w13_20261215",
+      "content": "unkind",
+      "meaning": "不友善的",
+      "type": "word",
+      "ph": "/ˌʌnˈkaɪnd/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w14_20261215",
+      "content": "negative information",
+      "meaning": "负面信息",
+      "type": "word",
+      "ph": "/ˈneɡətɪv ˌɪnfəˈmeɪʃn/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w15_20261215",
+      "content": "reputation",
+      "meaning": "名誉；声望",
+      "type": "word",
+      "ph": "/ˌrepjuˈteɪʃn/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w16_20261215",
+      "content": "evidence",
+      "meaning": "证据",
+      "type": "word",
+      "ph": "/ˈevɪdəns/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w17_20261215",
+      "content": "footage",
+      "meaning": "（录像）片段",
+      "type": "word",
+      "ph": "/ˈfʊtɪdʒ/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w18_20261215",
+      "content": "behavior",
+      "meaning": "行为；举止",
+      "type": "word",
+      "ph": "/bɪˈheɪvjə(r)/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w19_20261215",
+      "content": "honest conversation",
+      "meaning": "坦诚的谈话",
+      "type": "word",
+      "ph": "/ˈɒnɪst ˌkɒnvəˈseɪʃn/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w20_20261215",
+      "content": "boundary",
+      "meaning": "界限；边界",
+      "type": "word",
+      "ph": "/ˈbaʊndri/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w21_20261215",
+      "content": "incident",
+      "meaning": "事件；事故",
+      "type": "word",
+      "ph": "/ˈɪnsɪdənt/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w22_20261215",
+      "content": "witness",
+      "meaning": "证人；目击者",
+      "type": "word",
+      "ph": "/ˈwɪtnəs/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w25_20261215",
+      "content": "uncomfortable",
+      "meaning": "令人不舒服的",
+      "type": "word",
+      "ph": "/ʌnˈkʌmftəbl/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w27_20261215",
+      "content": "dominate",
+      "meaning": "支配；控制",
+      "type": "word",
+      "ph": "/ˈdɒmɪneɪt/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w28_20261215",
+      "content": "criticize",
+      "meaning": "批评；批判",
+      "type": "word",
+      "ph": "/ˈkrɪtɪsaɪz/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w29_20261215",
+      "content": "just joking",
+      "meaning": "只是开玩笑",
+      "type": "word",
+      "ph": "/dʒʌst ˈdʒəʊkɪŋ/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_w30_20261215",
+      "content": "real estate",
+      "meaning": "房地产",
+      "type": "word",
+      "ph": "/rɪəl ɪˈsteɪt/",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p0_20261215",
+      "content": "get along with someone",
+      "meaning": "与某人相处",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p2_20261215",
+      "content": "a lot of tension between us",
+      "meaning": "我们之间关系紧张",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p3_20261215",
+      "content": "take credit for my work",
+      "meaning": "把我的功劳据为己有",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p4_20261215",
+      "content": "talk behind my back",
+      "meaning": "在我背后说坏话",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p5_20261215",
+      "content": "blame me for mistakes",
+      "meaning": "把错误怪到我头上",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p6_20261215",
+      "content": "do one's fair share of the work",
+      "meaning": "做自己该做的那份工作",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p7_20261215",
+      "content": "spread negative information",
+      "meaning": "散布负面信息",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p8_20261215",
+      "content": "damage her reputation",
+      "meaning": "损害她的名誉",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p9_20261215",
+      "content": "speak to her manager/leader",
+      "meaning": "跟她的经理／领导谈",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p10_20261215",
+      "content": "keep a record of what happens",
+      "meaning": "把发生的事记录下来",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p11_20261215",
+      "content": "gather evidence",
+      "meaning": "收集证据",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p12_20261215",
+      "content": "look at the footage",
+      "meaning": "查看录像",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p13_20261215",
+      "content": "report the behavior to HR",
+      "meaning": "向人力资源部报告该行为",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p14_20261215",
+      "content": "have an honest conversation",
+      "meaning": "进行一次坦诚的谈话",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p15_20261215",
+      "content": "set clear rules/boundaries",
+      "meaning": "设定明确的规则／界限",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p16_20261215",
+      "content": "document incidents",
+      "meaning": "记录事件（日期、证人）",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p17_20261215",
+      "content": "treat someone in a bad way",
+      "meaning": "恶劣地对待某人",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p18_20261215",
+      "content": "share ideas directly",
+      "meaning": "直接分享想法",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb27_p19_20261215",
+      "content": "personal email",
+      "meaning": "私人邮件",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC27 Tell us about it 说说看"
     }
   ]
 };
