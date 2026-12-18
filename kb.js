@@ -374,9 +374,10 @@
 /* INJECT-B3-WB-20261130-KB */
 /* INJECT-B3-WB-20261204-MC22-KB */
 /* INJECT-B3-WB-20261215-MC27-KB */
+/* INJECT-B3-WB-20261218-MC01-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-  "version": "20261215-b3-wb-mc27",
+  "version": "20261218-b3-wb-mc01",
   "items": [
     {
       "id": "seed_monday",
@@ -17325,6 +17326,96 @@ var KB_SEED = /* SEED-MC21-WB */
       "ph": "",
       "level": "B3",
       "topic": "B3-MC27 Tell us about it 说说看"
+    },
+    {
+      "id": "b3wb01_w0_20261218",
+      "content": "film and TV extra",
+      "meaning": "影视群演",
+      "type": "word",
+      "ph": "/fɪlm ənd ˈtiːvi ˈekstrə/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01_w1_20261218",
+      "content": "once in a while",
+      "meaning": "偶尔",
+      "type": "word",
+      "ph": "/wʌns ɪn ə waɪl/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01_w2_20261218",
+      "content": "all walks of life",
+      "meaning": "各行各业",
+      "type": "word",
+      "ph": "/ɔːl wɔːks əv laɪf/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01_w6_20261218",
+      "content": "agency",
+      "meaning": "经纪公司",
+      "type": "word",
+      "ph": "/ˈeɪdʒənsi/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01_w8_20261218",
+      "content": "call time",
+      "meaning": "（片场）集合时间",
+      "type": "word",
+      "ph": "/kɔːl taɪm/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01_w9_20261218",
+      "content": "hurry up and wait",
+      "meaning": "急忙准备好，然后长时间等候",
+      "type": "word",
+      "ph": "/ˈhʌri ʌp ənd weɪt/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01_w12_20261218",
+      "content": "convincing",
+      "meaning": "逼真的，有说服力的",
+      "type": "word",
+      "ph": "/kənˈvɪnsɪŋ/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01_w13_20261218",
+      "content": "film set",
+      "meaning": "电影片场",
+      "type": "word",
+      "ph": "/fɪlm set/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01_w15_20261218",
+      "content": "pay the bills",
+      "meaning": "支付开销，维持生计",
+      "type": "word",
+      "ph": "/peɪ ðə bɪlz/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01_p3_20261218",
+      "content": "come by (work)",
+      "meaning": "得到（机会、工作）",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
     }
   ]
 };
