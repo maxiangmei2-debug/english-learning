@@ -375,9 +375,10 @@
 /* INJECT-B3-WB-20261204-MC22-KB */
 /* INJECT-B3-WB-20261215-MC27-KB */
 /* INJECT-B3-WB-20261218-MC01-KB */
+/* INJECT-B3-WB-20261222-MC01B-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-  "version": "20261218-b3-wb-mc01",
+  "version": "20261222-b3-wb-mc01b",
   "items": [
     {
       "id": "seed_monday",
@@ -17414,6 +17415,141 @@ var KB_SEED = /* SEED-MC21-WB */
       "meaning": "得到（机会、工作）",
       "type": "phrase",
       "ph": "",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w0_20261222",
+      "content": "acting",
+      "meaning": "表演；演技",
+      "type": "word",
+      "ph": "/ˈæktɪŋ/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w1_20261222",
+      "content": "leading characters",
+      "meaning": "主角",
+      "type": "word",
+      "ph": "/ˈliːdɪŋ ˈkærəktəz/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w2_20261222",
+      "content": "supporting characters",
+      "meaning": "配角",
+      "type": "word",
+      "ph": "/səˈpɔːtɪŋ ˈkærəktəz/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w3_20261222",
+      "content": "extra",
+      "meaning": "群众演员；临时演员",
+      "type": "word",
+      "ph": "/ˈekstrə/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w4_20261222",
+      "content": "cameo role",
+      "meaning": "客串角色",
+      "type": "word",
+      "ph": "/ˈkæmiəʊ rəʊl/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w5_20261222",
+      "content": "as well",
+      "meaning": "也；还",
+      "type": "word",
+      "ph": "/əz wel/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w6_20261222",
+      "content": "chit chat with",
+      "meaning": "与……闲聊",
+      "type": "word",
+      "ph": "/tʃɪt tʃæt wɪð/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w7_20261222",
+      "content": "come up with a solution",
+      "meaning": "想出解决办法",
+      "type": "word",
+      "ph": "/kʌm ʌp wɪð ə səˈluːʃn/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w8_20261222",
+      "content": "convince sb of sth",
+      "meaning": "使某人相信某事",
+      "type": "word",
+      "ph": "/kənˈvɪns/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w9_20261222",
+      "content": "good value for money",
+      "meaning": "物有所值",
+      "type": "word",
+      "ph": "/ɡʊd ˈvæljuː fɔː ˈmʌni/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w10_20261222",
+      "content": "organizational structure",
+      "meaning": "组织结构",
+      "type": "word",
+      "ph": "/ˌɔːɡənaɪˈzeɪʃənl ˈstrʌktʃə(r)/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w11_20261222",
+      "content": "bright and early",
+      "meaning": "一大早",
+      "type": "word",
+      "ph": "/braɪt ənd ˈɜːli/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w12_20261222",
+      "content": "sleep in late",
+      "meaning": "睡懒觉",
+      "type": "word",
+      "ph": "/sliːp ɪn leɪt/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w13_20261222",
+      "content": "annual",
+      "meaning": "年度的；每年的",
+      "type": "word",
+      "ph": "/ˈænjuəl/",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3wb01b_w14_20261222",
+      "content": "animation",
+      "meaning": "动画",
+      "type": "word",
+      "ph": "/ˌænɪˈmeɪʃn/",
       "level": "B3",
       "topic": "B3-MC01 Being a Film Extra 群众演员"
     }
