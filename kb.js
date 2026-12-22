@@ -376,9 +376,10 @@
 /* INJECT-B3-WB-20261215-MC27-KB */
 /* INJECT-B3-WB-20261218-MC01-KB */
 /* INJECT-B3-WB-20261222-MC01B-KB */
+/* INJECT-B3-LANG-20261222-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-  "version": "20261222-b3-wb-mc01b",
+  "version": "20261222-b3-language-study",
   "items": [
     {
       "id": "seed_monday",
@@ -17552,6 +17553,240 @@ var KB_SEED = /* SEED-MC21-WB */
       "ph": "/ˌænɪˈmeɪʃn/",
       "level": "B3",
       "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3lang_MC01_20261223",
+      "content": "present participle as adverbial of result",
+      "meaning": "现在分词作结果状语",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC01 Being a Film Extra 群众演员"
+    },
+    {
+      "id": "b3lang_MC02_20261223",
+      "content": "whatever happened to",
+      "meaning": "……怎么了／后来怎样了",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC02 Annoying Situations 烦心事"
+    },
+    {
+      "id": "b3lang_MC04_20261223",
+      "content": "and stuff",
+      "meaning": "诸如此类的东西",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC04 Socializing 社交"
+    },
+    {
+      "id": "b3lang_MC07_20261223",
+      "content": "present continuous for future",
+      "meaning": "现在进行时表将来",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC07 Mark Cuban on Business Questions 商业问答"
+    },
+    {
+      "id": "b3lang_MC08_20261223",
+      "content": "appeal to",
+      "meaning": "吸引；向……呼吁",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC08 Brain Invasion 大脑入侵"
+    },
+    {
+      "id": "b3lang_MC11_20261223",
+      "content": "custom vs. tradition",
+      "meaning": "习俗与传统的区别",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC11 Culture Shock 文化冲击"
+    },
+    {
+      "id": "b3lang_MC12_20261223",
+      "content": "make a difference",
+      "meaning": "有影响；起作用",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC12 A Day in the Life of a PA 行政助理的一天"
+    },
+    {
+      "id": "b3lang_MC13_20261223",
+      "content": "golden opportunity",
+      "meaning": "黄金机会；大好机会",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC13 The Power of Color in the Workplace 职场色彩的力量"
+    },
+    {
+      "id": "b3lang_MC15_20261223",
+      "content": "chances are",
+      "meaning": "很可能……",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC15 Ace That Interview 面试制胜"
+    },
+    {
+      "id": "b3lang_MC16_20261223",
+      "content": "only inversion",
+      "meaning": "only 引导的倒装句",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC16 Work for Yourself 自主创业"
+    },
+    {
+      "id": "b3lang_MC18_20261223",
+      "content": "work for",
+      "meaning": "为……工作；为……目标努力",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC18 The Perfect Workplace 理想职场"
+    },
+    {
+      "id": "b3lang_MC19_20261223",
+      "content": "past modals for degree of certainty",
+      "meaning": "情态动词表推测",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC19 He Might Have Gone Out 他可能出门了"
+    },
+    {
+      "id": "b3lang_MC21_20261223",
+      "content": "used to",
+      "meaning": "过去常常",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC21 Temping is Learning 做临时工也学习"
+    },
+    {
+      "id": "b3lang_MC22_20261223",
+      "content": "bet",
+      "meaning": "敢肯定；打赌",
+      "type": "word",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC22 Flight Problems 航班问题"
+    },
+    {
+      "id": "b3lang_MC23_20261223",
+      "content": "have someone do something",
+      "meaning": "让某人做某事",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC23 Teamwork at Apple 苹果的团队合作"
+    },
+    {
+      "id": "b3lang_MC25_20261223",
+      "content": "after all",
+      "meaning": "毕竟；终究",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC25 Changing Holiday Policies 调整休假政策"
+    },
+    {
+      "id": "b3lang_MC26_20261223",
+      "content": "on the back of",
+      "meaning": "由于；紧随其后",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC26 Growing Pains 成长的烦恼"
+    },
+    {
+      "id": "b3lang_MC29_20261223",
+      "content": "past perfect",
+      "meaning": "过去完成时",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3lang_MC30_20261223",
+      "content": "providing that",
+      "meaning": "假如；条件是",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC30 The Office of the Future 未来办公室"
+    },
+    {
+      "id": "b3lang_MC32_20261223",
+      "content": "might want to",
+      "meaning": "或许可以考虑（委婉建议）",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC32 Working Abroad 海外工作"
+    },
+    {
+      "id": "b3lang_MC33_20261223",
+      "content": "get a grip",
+      "meaning": "控制情绪；冷静下来",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC33 Welcoming Change 拥抱变化"
+    },
+    {
+      "id": "b3lang_MC34_20261223",
+      "content": "to whom it may concern",
+      "meaning": "致有关人士（正式信函开头）",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC34 What to do at the Closing stage 收尾阶段怎么做"
+    },
+    {
+      "id": "b3lang_MC36_20261223",
+      "content": "24/7",
+      "meaning": "全天候；每周7天每天24小时",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC36 Working Holidays 打工度假"
+    },
+    {
+      "id": "b3lang_MC37_20261223",
+      "content": "my way or the highway",
+      "meaning": "要么听我的，要么走人",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC37 The Perfectionist Visionary 完美主义的远见者"
+    },
+    {
+      "id": "b3lang_MC39_20261223",
+      "content": "zero conditional",
+      "meaning": "零条件句（一般现在时表真理）",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC39 Advice to Small Business Owners 给小企业主的建议"
+    },
+    {
+      "id": "b3lang_MC40_20261223",
+      "content": "not to mention",
+      "meaning": "更不用说",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC40 Teamwork Makes the Dream Work 团队合作成就梦想"
     }
   ]
 };
