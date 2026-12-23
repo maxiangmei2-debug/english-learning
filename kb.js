@@ -377,9 +377,10 @@
 /* INJECT-B3-WB-20261218-MC01-KB */
 /* INJECT-B3-WB-20261222-MC01B-KB */
 /* INJECT-B3-LANG-20261222-KB */
+/* INJECT-B3-WB-20261223-MC29-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-  "version": "20261222-b3-language-study",
+  "version": "20261223-b3-wb-mc29",
   "items": [
     {
       "id": "seed_monday",
@@ -17787,6 +17788,312 @@ var KB_SEED = /* SEED-MC21-WB */
       "ph": "",
       "level": "B3",
       "topic": "B3-MC40 Teamwork Makes the Dream Work 团队合作成就梦想"
+    },
+    {
+      "id": "b3wb29_w0_20261223",
+      "content": "behaviour",
+      "meaning": "行为；举止",
+      "type": "word",
+      "ph": "/bɪˈheɪvjə(r)/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w1_20261223",
+      "content": "cuisine",
+      "meaning": "菜肴；烹饪风格",
+      "type": "word",
+      "ph": "/kwɪˈziːn/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w2_20261223",
+      "content": "idiom",
+      "meaning": "习语；成语",
+      "type": "word",
+      "ph": "/ˈɪdiəm/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w3_20261223",
+      "content": "frame",
+      "meaning": "陷害；诬陷",
+      "type": "word",
+      "ph": "/freɪm/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w4_20261223",
+      "content": "request",
+      "meaning": "请求；要求",
+      "type": "word",
+      "ph": "/rɪˈkwest/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w5_20261223",
+      "content": "ignore",
+      "meaning": "忽视；不理会",
+      "type": "word",
+      "ph": "/ɪɡˈnɔː(r)/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w6_20261223",
+      "content": "lift",
+      "meaning": "举起；抬起",
+      "type": "word",
+      "ph": "/lɪft/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w7_20261223",
+      "content": "raise",
+      "meaning": "举起；提高；筹集",
+      "type": "word",
+      "ph": "/reɪz/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w8_20261223",
+      "content": "obvious",
+      "meaning": "明显的；显而易见的",
+      "type": "word",
+      "ph": "/ˈɒbviəs/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w9_20261223",
+      "content": "eager",
+      "meaning": "渴望的；热切的",
+      "type": "word",
+      "ph": "/ˈiːɡə(r)/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w10_20261223",
+      "content": "indicator",
+      "meaning": "指示器；迹象；标志",
+      "type": "word",
+      "ph": "/ˈɪndɪkeɪtə(r)/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w11_20261223",
+      "content": "literal",
+      "meaning": "字面的；逐字的",
+      "type": "word",
+      "ph": "/ˈlɪtərəl/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w12_20261223",
+      "content": "figurative",
+      "meaning": "比喻的；引申的",
+      "type": "word",
+      "ph": "/ˈfɪɡjərətɪv/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w13_20261223",
+      "content": "disappointed",
+      "meaning": "感到失望的",
+      "type": "word",
+      "ph": "/ˌdɪsəˈpɔɪntɪd/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w14_20261223",
+      "content": "disappointing",
+      "meaning": "令人失望的",
+      "type": "word",
+      "ph": "/ˌdɪsəˈpɔɪntɪŋ/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_w15_20261223",
+      "content": "greet",
+      "meaning": "问候；迎接",
+      "type": "word",
+      "ph": "/ɡriːt/",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p0_20261223",
+      "content": "culture shock",
+      "meaning": "文化冲击",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p1_20261223",
+      "content": "be shocked by sth",
+      "meaning": "对某事感到震惊",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p2_20261223",
+      "content": "be confused by sth",
+      "meaning": "对某事感到困惑",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p3_20261223",
+      "content": "not literal speech",
+      "meaning": "非字面意义的表达",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p4_20261223",
+      "content": "figurative speech",
+      "meaning": "比喻性表达",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p5_20261223",
+      "content": "ask follow-up questions",
+      "meaning": "追问；提出后续问题",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p6_20261223",
+      "content": "be framed for sth",
+      "meaning": "被诬陷犯……",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p7_20261223",
+      "content": "ask for something",
+      "meaning": "请求某物",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p8_20261223",
+      "content": "ignore someone/something",
+      "meaning": "不理会某人／某事",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p9_20261223",
+      "content": "hard to see/notice",
+      "meaning": "难以看见／察觉",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p10_20261223",
+      "content": "easy to see/notice",
+      "meaning": "容易看见／察觉",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p11_20261223",
+      "content": "be eager to do sth",
+      "meaning": "渴望做某事",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p12_20261223",
+      "content": "40%-50% sure",
+      "meaning": "四五成把握",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p13_20261223",
+      "content": "greet each other",
+      "meaning": "互相问候",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p14_20261223",
+      "content": "in different ways",
+      "meaning": "以不同的方式",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p15_20261223",
+      "content": "depending on",
+      "meaning": "取决于；根据",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p16_20261223",
+      "content": "by the time",
+      "meaning": "到……时候为止",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3wb29_p17_20261223",
+      "content": "make sb feel + adj.",
+      "meaning": "使某人感到……",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
     }
   ]
 };
