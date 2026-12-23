@@ -378,9 +378,10 @@
 /* INJECT-B3-WB-20261222-MC01B-KB */
 /* INJECT-B3-LANG-20261222-KB */
 /* INJECT-B3-WB-20261223-MC29-KB */
+/* INJECT-B3-BYTHETIME-20261223-MC29-KB */
 var KB_SEED = /* SEED-MC21-WB */
 {
-  "version": "20261223-b3-wb-mc29",
+  "version": "20261223-b3-mc29-bythetime",
   "items": [
     {
       "id": "seed_monday",
@@ -18090,6 +18091,24 @@ var KB_SEED = /* SEED-MC21-WB */
       "id": "b3wb29_p17_20261223",
       "content": "make sb feel + adj.",
       "meaning": "使某人感到……",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3btt_0_20261224",
+      "content": "by the time + 过去时, had done",
+      "meaning": "到……时候为止（已经……）：by the time 从句用一般过去时，主句用过去完成时",
+      "type": "phrase",
+      "ph": "",
+      "level": "B3",
+      "topic": "B3-MC29 Yes or No 是与非"
+    },
+    {
+      "id": "b3btt_1_20261224",
+      "content": "by the time + 现在时, will have done",
+      "meaning": "到……时候为止（将会已经……）：by the time 从句用一般现在时，主句用将来完成时",
       "type": "phrase",
       "ph": "",
       "level": "B3",

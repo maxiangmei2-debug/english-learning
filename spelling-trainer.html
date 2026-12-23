@@ -7,12 +7,12 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="build-version" content="20261223-1027">
+<meta name="build-version" content="20261223-1036">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>词汇拼写训练营</title>
-<script src="level-config.js?v=20261223-1027"></script>
-<script src="vocab_dict.js?v=20261223-1027"></script>
-<script src="practice_publish.js?v=20261223-1027"></script>
+<script src="level-config.js?v=20261223-1036"></script>
+<script src="vocab_dict.js?v=20261223-1036"></script>
+<script src="practice_publish.js?v=20261223-1036"></script>
 <style>
   :root {
     --primary:#6366F1; --primary-light:#EEF2FF; --primary-dark:#4F46E5;
@@ -281,7 +281,7 @@
 </style>
 </head>
 <body>
-<a href="index.html?v=20261223-1027" style="display:inline-block;margin:8px 16px;padding:6px 14px;background:#10B981;color:white;border-radius:8px;text-decoration:none;font-size:14px;font-weight:500;">← 返回首页</a>
+<a href="index.html?v=20261223-1036" style="display:inline-block;margin:8px 16px;padding:6px 14px;background:#10B981;color:white;border-radius:8px;text-decoration:none;font-size:14px;font-weight:500;">← 返回首页</a>
 
 <!-- ===== 首页 ===== -->
 <div class="home-page" id="homePage">
@@ -80044,7 +80044,12 @@ const WORDS = [
   {"en":"in different ways","cn":"以不同的方式","ph":"翻译解析（介词 in + 复数 ways，勿写 by different way）","level":"B3","topic":"B3-MC29 Yes or No 是与非","opts":[{"cn":"举起；提高；筹集","en":"other"},{"cn":"以不同的方式","en":"in different ways"},{"cn":"追问；提出后续问题","en":"other"},{"cn":"取决于；根据","en":"other"}],"explain":"【MC29 白板】in different ways = 以不同的方式"},
   {"en":"depending on","cn":"取决于；根据","ph":"翻译解析 depending on where they are from","level":"B3","topic":"B3-MC29 Yes or No 是与非","opts":[{"cn":"比喻性表达","en":"other"},{"cn":"不理会某人／某事","en":"other"},{"cn":"互相问候","en":"other"},{"cn":"取决于；根据","en":"depending on"}],"explain":"【MC29 白板】depending on = 取决于；根据"},
   {"en":"by the time","cn":"到……时候为止","ph":"Language Study By the time he graduated, he had lived in London for six years","level":"B3","topic":"B3-MC29 Yes or No 是与非","opts":[{"cn":"到……时候为止","en":"by the time"},{"cn":"陷害；诬陷","en":"other"},{"cn":"感到失望的","en":"other"},{"cn":"追问；提出后续问题","en":"other"}],"explain":"【MC29 白板】by the time = 到……时候为止"},
-  {"en":"make sb feel + adj.","cn":"使某人感到……","ph":"翻译解析 which made her feel a little disappointed","level":"B3","topic":"B3-MC29 Yes or No 是与非","opts":[{"cn":"明显的；显而易见的","en":"other"},{"cn":"到……时候为止","en":"other"},{"cn":"使某人感到……","en":"make sb feel + adj."},{"cn":"难以看见／察觉","en":"other"}],"explain":"【MC29 白板】make sb feel + adj. = 使某人感到……"}];;
+  {"en":"make sb feel + adj.","cn":"使某人感到……","ph":"翻译解析 which made her feel a little disappointed","level":"B3","topic":"B3-MC29 Yes or No 是与非","opts":[{"cn":"明显的；显而易见的","en":"other"},{"cn":"到……时候为止","en":"other"},{"cn":"使某人感到……","en":"make sb feel + adj."},{"cn":"难以看见／察觉","en":"other"}],"explain":"【MC29 白板】make sb feel + adj. = 使某人感到……"},
+/* INJECT-B3-BYTHETIME-20261223-MC29-SPELL */
+,
+/* INJECT-B3-BYTHETIME-20261223-MC29-SPELL-FIX */
+  {"en":"by the time + 过去时, had done","cn":"到……时候为止（已经……）：by the time 从句用一般过去时，主句用过去完成时","ph":"","level":"B3","topic":"B3-MC29 Yes or No 是与非","opts":[{"cn":"承诺；投入","en":"other"},{"cn":"起飞","en":"other"},{"cn":"收集证据","en":"other"},{"cn":"到……时候为止（已经……）：by the time 从句用一般过去时，主句用过去完成时","en":"by the time + 过去时, had done"}],"explain":"【MC29 by the time 用法】by the time + 过去时, had done = 到……时候为止（已经……）：by the time 从句用一般过去时，主句用过去完成时"},
+  {"en":"by the time + 现在时, will have done","cn":"到……时候为止（将会已经……）：by the time 从句用一般现在时，主句用将来完成时","ph":"","level":"B3","topic":"B3-MC29 Yes or No 是与非","opts":[{"cn":"排定优先级","en":"other"},{"cn":"想出解决办法","en":"other"},{"cn":"创新者","en":"other"},{"cn":"到……时候为止（将会已经……）：by the time 从句用一般现在时，主句用将来完成时","en":"by the time + 现在时, will have done"}],"explain":"【MC29 by the time 用法】by the time + 现在时, will have done = 到……时候为止（将会已经……）：by the time 从句用一般现在时，主句用将来完成时"}];;
 
 /* ===== 级别过滤 (B1/B2) ===== */
 (function () {
@@ -81003,7 +81008,7 @@ document.addEventListener('keydown', function(e) {
   // 结果页不再用回车自动返回首页（避免误触退回），需手动点"返回首页"
 });
 </script>
-<div id="__ver_badge" style="position:fixed;right:6px;bottom:6px;z-index:99999;font-size:10px;color:#9ca3af;background:rgba(255,255,255,.7);padding:2px 6px;border-radius:6px;pointer-events:none;font-family:sans-serif;">v20261223-1027</div>
-  <script src="kb.js?v=20261223-1027"></script>
+<div id="__ver_badge" style="position:fixed;right:6px;bottom:6px;z-index:99999;font-size:10px;color:#9ca3af;background:rgba(255,255,255,.7);padding:2px 6px;border-radius:6px;pointer-events:none;font-family:sans-serif;">v20261223-1036</div>
+  <script src="kb.js?v=20261223-1036"></script>
 </body>
 </html>

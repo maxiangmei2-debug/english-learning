@@ -7,12 +7,12 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="build-version" content="20261223-1027">
+<meta name="build-version" content="20261223-1036">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>学习模块</title>
-<script src="level-config.js?v=20261223-1027"></script>
-<script src="vocab_dict.js?v=20261223-1027"></script>
-<script src="practice_publish.js?v=20261223-1027"></script>
+<script src="level-config.js?v=20261223-1036"></script>
+<script src="vocab_dict.js?v=20261223-1036"></script>
+<script src="practice_publish.js?v=20261223-1036"></script>
 <style>
 :root {
   --primary: #6366F1; --primary-light: #EEF2FF;
@@ -205,7 +205,7 @@ body {
 <body>
 
 <div class="top-bar">
-  <a href="study-plan.html?v=20261223-1027">← 学习计划</a>
+  <a href="study-plan.html?v=20261223-1036">← 学习计划</a>
   <h1 id="moduleTitle">学习模块</h1>
   <span id="sessionBadge" class="badge">第1课</span>
 </div>
@@ -238,6 +238,7 @@ var sessionIdx = parseInt(getParam('session') || '0');
 /* INJECT-B3-WB-20261222-MC01B-MOD */
 /* INJECT-B3-LANG-20261222-MOD */
 /* INJECT-B3-WB-20261223-MC29-MOD */
+/* INJECT-B3-BYTHETIME-20261223-MC29-MOD */
 var MODULES = {
   "u1": {
     "phase": "基础语法",
@@ -3584,6 +3585,11 @@ var MODULES = {
         "type": "grammar",
         "title": "🧩 MC29 白板与翻译纠错 · 语法与例句",
         "content": "<div class=\"example-box\"><b>过去完成时 Past Perfect</b>：had done<br>① 两个过去事件的先后：had done before did；② 到过去某时间点为止：by the time + did, had done；③ 第三条件句：If ... had done, ... would have done</div><div class=\"example-box\"><b>which 非限制性定语从句</b>：..., which made her feel...<br>which 指代前面整个主句，前面必须有逗号；不能用 that</div><div class=\"example-box\"><b>depend on + wh- 从句</b>：depending on where they are from<br>介词 on 后接宾语从句，用陈述语序（where they are from），不能写成 according come from</div><div class=\"example-box\"><b>make sb feel + adj.</b>：made her feel a little disappointed<br>-ed 修饰人（感到失望），-ing 修饰物（令人失望）；时态与主句一致用过去式 made</div><div class=\"example-box\"><b>❌ She realised,her friend had left before her arrived,it makes her a little disapper.</b><br><span class=\"right\">✅ She later realized that her friend had left the party before she arrived, which made her feel a little disappointed.</span><br>① 逗号不能直接连接两个完整句子（comma splice），用 that 引导宾语从句；② before 后是从句主语 she，不是宾格 her；③ 过去的事用 made，不用 makes；④ disappointed 修饰人（感到失望的），注意拼写；⑤ which 引导非限制性定语从句指代整句，表「这让她……」</div><div class=\"example-box\"><b>❌ In China,people ask each other by different way according come from.</b><br><span class=\"right\">✅ In China, people greet each other in different ways depending on where they are from.</span><br>① 「问候」用 greet，不用 ask；② 「以不同方式」用 in different ways（介词 in + 复数 ways），不是 by different way；③ 「根据」用 depending on，后接 wh- 从句 where they are from（陈述语序）；④ be from = come from，从句里用 they are from 才符合语序</div><div class=\"example-box\"><span class=\"en\">She later realized that her friend had left the party before she arrived, which made her feel a little disappointed.</span> — 她后来意识到，在她到达之前她的朋友就已经离开了派对，这让她感到有点失望。</div><div class=\"example-box\"><span class=\"en\">In China, people greet each other in different ways depending on where they are from.</span> — 在中国，人们根据他们来自哪里，以不同的方式互相问候。</div><div class=\"example-box\"><span class=\"en\">Culture shock is to feel shocked by the behaviours or culture in a new place.</span> — 文化冲击是指在新地方因当地行为或文化而感到震惊。</div><div class=\"example-box\"><span class=\"en\">I was shocked by something.</span> — 我被某件事震惊了。</div><div class=\"example-box\"><span class=\"en\">I was confused by something.</span> — 我被某件事弄糊涂了。</div><div class=\"example-box\"><span class=\"en\">I'm eager to improve my English.</span> — 我渴望提高我的英语。</div><div class=\"example-box\"><span class=\"en\">I assume it's going to rain.</span> — 我猜要下雨了。</div><div class=\"example-box\"><span class=\"en\">I was being framed for stealing 'a bag'.</span> — 我被诬陷偷了一个包。</div><div class=\"example-box\"><span class=\"en\">It's very hard to notice.</span> — 这很难被注意到。</div>"
+      },
+      {
+        "type": "grammar",
+        "title": "🧩 MC29 by the time 用法专项（过去／将来参照）",
+        "content": "<div class=\"example-box\"><b>过去参照：By the time + 一般过去时, 主句 had done</b>：By the time he graduated, he had lived in London for six years.<br>到过去某个时间点为止，某事已经发生。从句用一般过去时，主句用过去完成时（had done）。课本原句。</div><div class=\"example-box\"><b>将来参照：By the time + 一般现在时, 主句 will have done</b>：By the time you come back, I will have finished the report.<br>到将来某个时间点为止，某事将会已经完成。从句用一般现在时表将来，主句用将来完成时（will have done）。</div><div class=\"example-box\"><b>by the time vs when</b>：By the time I got there, the train had already left.<br>by the time 强调「到某个时间点为止已经完成」，常与完成时连用；when 只表「当……时」，不强调完成状态。</div><div class=\"example-box\"><b>易错点 1：主句漏用完成时</b>：❌ By the time I got there, the train left.<br>✅ By the time I got there, the train had left. 从句已用过去时，主句须用过去完成时 had done。</div><div class=\"example-box\"><b>易错点 2：从句误用完成时</b>：❌ By the time he had graduated, he lived in London for six years.<br>✅ By the time he graduated, he had lived in London for six years. 完成时放在主句，从句用一般过去时。</div><div class=\"example-box\"><span class=\"en\">By the time he graduated, he had lived in London for six years.</span> — 到毕业时，他已经在伦敦住了六年。</div><div class=\"example-box\"><span class=\"en\">By the time I got to the station, the train had already left.</span> — 到我到达车站时，火车已经开走了。</div><div class=\"example-box\"><span class=\"en\">By the time you come back, I will have finished the report.</span> — 到你回来时，我将已经完成这份报告。</div>"
       }
     ]
   },
@@ -4637,7 +4643,7 @@ function renderModule() {
 
   // Bottom navigation
   html += '<div class="complete-area">';
-  html += '<a href="study-plan.html?v=20261223-1027" class="btn btn-primary">← 返回学习计划打卡</a>';
+  html += '<a href="study-plan.html?v=20261223-1036" class="btn btn-primary">← 返回学习计划打卡</a>';
   html += '</div>';
 
   document.getElementById('moduleContent').innerHTML = html;
@@ -4656,8 +4662,8 @@ if (!unitId || !MODULES[unitId]) {
 renderModule();
 </script>
 
-<div id="__ver_badge" style="position:fixed;right:6px;bottom:6px;z-index:99999;font-size:10px;color:#9ca3af;background:rgba(255,255,255,.7);padding:2px 6px;border-radius:6px;pointer-events:none;font-family:sans-serif;">v20261223-1027</div>
-  <script src="kb.js?v=20261223-1027"></script>
+<div id="__ver_badge" style="position:fixed;right:6px;bottom:6px;z-index:99999;font-size:10px;color:#9ca3af;background:rgba(255,255,255,.7);padding:2px 6px;border-radius:6px;pointer-events:none;font-family:sans-serif;">v20261223-1036</div>
+  <script src="kb.js?v=20261223-1036"></script>
 <script>
 (function(){
   function spkText(raw){
